@@ -1,0 +1,46 @@
+26/12/08 10:29:02 INFO SparkContext: Running Spark version 3.5.4
+26/12/08 10:29:02 INFO SparkContext: OS info Linux, 6.18.33.2-microsoft-standard-WSL2, amd64
+26/12/08 10:29:02 INFO SparkContext: Java version 17.0.13
+26/12/08 10:29:02 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/08 10:29:03 INFO ResourceUtils: ==============================================================
+26/12/08 10:29:03 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/08 10:29:03 INFO ResourceUtils: ==============================================================
+26/12/08 10:29:03 INFO SparkContext: Submitted application: 07_grafik
+26/12/08 10:29:03 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/08 10:29:03 INFO ResourceProfile: Limiting resource is cpu
+26/12/08 10:29:03 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/08 10:29:03 INFO SecurityManager: Changing view acls to: spark
+26/12/08 10:29:03 INFO SecurityManager: Changing modify acls to: spark
+26/12/08 10:29:03 INFO SecurityManager: Changing view acls groups to: 
+26/12/08 10:29:03 INFO SecurityManager: Changing modify acls groups to: 
+26/12/08 10:29:03 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/12/08 10:29:03 INFO Utils: Successfully started service 'sparkDriver' on port 40101.
+26/12/08 10:29:03 INFO SparkEnv: Registering MapOutputTracker
+26/12/08 10:29:03 INFO SparkEnv: Registering BlockManagerMaster
+26/12/08 10:29:03 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/08 10:29:03 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/08 10:29:03 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/08 10:29:03 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-63e130cd-9a72-47b5-b185-fabcb1c104ba
+26/12/08 10:29:04 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/12/08 10:29:04 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/08 10:29:04 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/08 10:29:04 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/08 10:29:04 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/08 10:29:04 INFO TransportClientFactory: Successfully created connection to spark-master/172.20.0.2:7077 after 56 ms (0 ms spent in bootstraps)
+26/12/08 10:29:05 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261208102905-0005
+26/12/08 10:29:05 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261208102905-0005/0 on worker-20261208100453-172.20.0.3-45537 (172.20.0.3:45537) with 2 core(s)
+26/12/08 10:29:05 INFO StandaloneSchedulerBackend: Granted executor ID app-20261208102905-0005/0 on hostPort 172.20.0.3:45537 with 2 core(s), 2.0 GiB RAM
+26/12/08 10:29:05 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 46595.
+26/12/08 10:29:05 INFO NettyBlockTransferService: Server created on spark-master:46595
+26/12/08 10:29:05 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/08 10:29:05 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, spark-master, 46595, None)
+26/12/08 10:29:05 INFO BlockManagerMasterEndpoint: Registering block manager spark-master:46595 with 1048.8 MiB RAM, BlockManagerId(driver, spark-master, 46595, None)
+26/12/08 10:29:05 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, spark-master, 46595, None)
+26/12/08 10:29:05 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, spark-master, 46595, None)
+26/12/08 10:29:05 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261208102905-0005/0 is now RUNNING
+26/12/08 10:29:05 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/12/08 10:29:33 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+26/12/08 10:29:39 WARN Instrumentation: [72c1e35b] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:29:40 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.blas.JNIBLAS
+26/12/08 10:29:40 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.blas.VectorBLAS
+26/12/08 10:29:40 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.lapack.JNILAPACK

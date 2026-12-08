@@ -1,0 +1,18 @@
+Batas pemangkasan: {'bedrooms': (1.0, 6.0), 'bathrooms': (1.0, 4.5), 'sqft_living': (670.0, 5620.0), 'sqft_lot': (907.0, 235224.0), 'sqft_above': (620.0, 4770.0), 'lat': (47.2048, 47.7748), 'long': (-122.425, -121.756), 'sqft_living15': (880.0, 4460.0), 'sqft_lot15': (1090.0, 215622.0)}
+Data latih: 17335 | data uji: 4262 | fitur: 16
+Memproses Linear (price) ...
+  RMSE CV per regParam: {0.0: 210616.0884, 0.001: 210616.0884, 0.01: 210616.0883, 0.1: 210616.0877, 1.0: 210616.0818}
+Memproses Polinomial-3 (price) ...
+  RMSE CV per regParam: {0.0: 174202.8373, 0.001: 208756.5788, 0.01: 208753.5951, 0.1: 208723.2201, 1.0: 208424.3979}
+Memproses Linear (log_price) ...
+  RMSE CV per regParam: {0.0: 0.2523, 0.001: 0.2523, 0.01: 0.2525, 0.1: 0.2575, 1.0: 0.3265}
+Memproses Polinomial-3 (log_price) ...
+  RMSE CV per regParam: {0.0: 0.2093, 0.001: 0.2136, 0.01: 0.2057, 0.1: 0.2249, 1.0: 0.2766}
+
+=== HASIL (RMSE, MAE, R2 dalam skala harga asli, USD) ===
+Model                      regParam        RMSE         MAE   R2 uji  R2 latih  tuning(s)  latih(s)  pred(s)
+------------------------------------------------------------------------------------------------------------
+Linear (price)                  1.0     196,220     124,842   0.6742    0.6791       15.9      0.74     0.26
+Polinomial-3 (price)            0.0     221,178      94,527   0.5861    0.8799      124.4     10.61     0.29
+Linear (log_price)              0.0     182,340     109,682   0.7187    0.7448       11.9      0.61     0.21
+Polinomial-3 (log_price)       0.01     186,603      83,180   0.7054    0.8788      126.8     16.09     0.52

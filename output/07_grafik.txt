@@ -1,0 +1,6 @@
+mkdir -p failed for path /home/spark/.config/matplotlib: [Errno 13] Permission denied: '/home/spark'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-8dewkfuj because there was an issue with the default path (/home/spark/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Tersimpan: /opt/output/grafik/1_harga_per_grade.png
+Tersimpan: /opt/output/grafik/2_harga_per_dekade.png
+Tersimpan: /opt/output/grafik/3_prediksi_vs_aktual.png
+Tersimpan: /opt/output/grafik/4_waktu_vs_baris.png

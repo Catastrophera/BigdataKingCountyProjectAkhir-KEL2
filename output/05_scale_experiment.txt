@@ -1,0 +1,14 @@
+Data latih dasar: 17335 baris
+x1   baris=17335     agregasi=1.20s  linear=2.60s  poli3=9.91s
+x5   baris=86675     agregasi=0.52s  linear=3.05s  poli3=36.60s
+x10  baris=173350    agregasi=0.45s  linear=2.83s  poli3=69.61s
+x25  baris=433375    agregasi=0.48s  linear=3.43s  poli3=-
+x50  baris=866750    agregasi=0.51s  linear=6.40s  poli3=-
+
+=== HASIL EKSPERIMEN SKALA (detik) ===
+ Faktor     Baris  Agregasi   Linear  Polinomial-3
+      1     17335      1.20     2.60          9.91
+      5     86675      0.52     3.05         36.60
+     10    173350      0.45     2.83         69.61
+     25    433375      0.48     3.43             -
+     50    866750      0.51     6.40             -

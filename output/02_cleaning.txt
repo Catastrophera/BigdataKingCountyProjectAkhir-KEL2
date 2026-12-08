@@ -1,0 +1,74 @@
+
+=== 1. SKEMA DATA MENTAH ===
+root
+ |-- id: long (nullable = true)
+ |-- date: string (nullable = true)
+ |-- price: double (nullable = true)
+ |-- bedrooms: integer (nullable = true)
+ |-- bathrooms: double (nullable = true)
+ |-- sqft_living: integer (nullable = true)
+ |-- sqft_lot: integer (nullable = true)
+ |-- floors: double (nullable = true)
+ |-- waterfront: integer (nullable = true)
+ |-- view: integer (nullable = true)
+ |-- condition: integer (nullable = true)
+ |-- grade: integer (nullable = true)
+ |-- sqft_above: integer (nullable = true)
+ |-- sqft_basement: integer (nullable = true)
+ |-- yr_built: integer (nullable = true)
+ |-- yr_renovated: integer (nullable = true)
+ |-- zipcode: integer (nullable = true)
+ |-- lat: double (nullable = true)
+ |-- long: double (nullable = true)
+ |-- sqft_living15: integer (nullable = true)
+ |-- sqft_lot15: integer (nullable = true)
+
+Jumlah baris: 21613 | jumlah kolom: 21
+
+=== 2. NILAI KOSONG PER KOLOM ===
+-RECORD 0------------
+ id            | 0   
+ date          | 0   
+ price         | 0   
+ bedrooms      | 0   
+ bathrooms     | 0   
+ sqft_living   | 0   
+ sqft_lot      | 0   
+ floors        | 0   
+ waterfront    | 0   
+ view          | 0   
+ condition     | 0   
+ grade         | 0   
+ sqft_above    | 0   
+ sqft_basement | 0   
+ yr_built      | 0   
+ yr_renovated  | 0   
+ zipcode       | 0   
+ lat           | 0   
+ long          | 0   
+ sqft_living15 | 0   
+ sqft_lot15    | 0   
+
+=== 3. DATA ANOMALI ===
+price <= 0        : 0 baris
+bedrooms == 0     : 13 baris
+bathrooms == 0    : 10 baris
+sqft_living <= 0  : 0 baris
+
+=== 4. RINGKASAN ===
+Baris mentah              : 21613
+Setelah dropna + duplikat : 21613
+Baris bersih (Parquet)    : 21597
+Baris dibuang             : 16
+Tersimpan di              : hdfs://namenode:8020/clean/kc_house
++----------+---------------+---------+--------+---------+-----------+--------+------+----------+----+---------+-----+----------+-------------+--------+------------+-------+-------+--------+-------------+----------+---------+---------+------------+
+|        id|           date|    price|bedrooms|bathrooms|sqft_living|sqft_lot|floors|waterfront|view|condition|grade|sqft_above|sqft_basement|yr_built|yr_renovated|zipcode|    lat|    long|sqft_living15|sqft_lot15|sale_year|house_age|is_renovated|
++----------+---------------+---------+--------+---------+-----------+--------+------+----------+----+---------+-----+----------+-------------+--------+------------+-------+-------+--------+-------------+----------+---------+---------+------------+
+|2768000400|20141230T000000| 640000.0|       4|      2.0|       2360|    6000|   2.0|         0|   0|        4|    8|      2360|            0|    1904|           0|  98107|47.6702|-122.362|         1730|      4700|     2014|      110|           0|
+|1432701230|20140729T000000| 309000.0|       3|      1.0|       1280|    9656|   1.0|         0|   0|        4|    6|       920|          360|    1959|           0|  98058|47.4485|-122.175|         1340|      8808|     2014|       55|           0|
+|3454000060|20140722T000000|1000000.0|       4|      2.5|       2610|    3277|   1.5|         0|   0|        5|    8|      1920|          690|    1922|           0|  98103|47.6636| -122.33|         1810|      3277|     2014|       92|           0|
+|1529200340|20150108T000000| 496500.0|       3|      2.5|       2260|    3640|   2.0|         0|   0|        3|    8|      2260|            0|    1994|           0|  98072|47.7356|-122.157|         2350|      3710|     2015|       21|           0|
+|1563102435|20141210T000000| 950000.0|       3|     1.75|       2150|    4200|   1.0|         0|   4|        5|    8|      1140|         1010|    1960|           0|  98116|47.5671|-122.405|         2510|      7500|     2014|       54|           0|
++----------+---------------+---------+--------+---------+-----------+--------+------+----------+----+---------+-----+----------+-------------+--------+------------+-------+-------+--------+-------------+----------+---------+---------+------------+
+only showing top 5 rows
+

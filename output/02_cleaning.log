@@ -1,0 +1,41 @@
+26/12/08 10:13:25 INFO SparkContext: Running Spark version 3.5.4
+26/12/08 10:13:25 INFO SparkContext: OS info Linux, 6.18.33.2-microsoft-standard-WSL2, amd64
+26/12/08 10:13:25 INFO SparkContext: Java version 17.0.13
+26/12/08 10:13:25 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/08 10:13:26 INFO ResourceUtils: ==============================================================
+26/12/08 10:13:26 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/08 10:13:26 INFO ResourceUtils: ==============================================================
+26/12/08 10:13:26 INFO SparkContext: Submitted application: 02_cleaning
+26/12/08 10:13:26 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/08 10:13:26 INFO ResourceProfile: Limiting resource is cpu
+26/12/08 10:13:26 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/08 10:13:26 INFO SecurityManager: Changing view acls to: spark
+26/12/08 10:13:26 INFO SecurityManager: Changing modify acls to: spark
+26/12/08 10:13:26 INFO SecurityManager: Changing view acls groups to: 
+26/12/08 10:13:26 INFO SecurityManager: Changing modify acls groups to: 
+26/12/08 10:13:26 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/12/08 10:13:26 INFO Utils: Successfully started service 'sparkDriver' on port 43531.
+26/12/08 10:13:26 INFO SparkEnv: Registering MapOutputTracker
+26/12/08 10:13:26 INFO SparkEnv: Registering BlockManagerMaster
+26/12/08 10:13:26 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/08 10:13:26 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/08 10:13:26 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/08 10:13:26 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-5bc5fc54-19d0-4eb6-bccd-f4dc34ba289b
+26/12/08 10:13:26 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/12/08 10:13:26 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/08 10:13:26 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/08 10:13:26 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/08 10:13:27 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/08 10:13:27 INFO TransportClientFactory: Successfully created connection to spark-master/172.20.0.2:7077 after 31 ms (0 ms spent in bootstraps)
+26/12/08 10:13:27 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261208101327-0000
+26/12/08 10:13:27 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 34007.
+26/12/08 10:13:27 INFO NettyBlockTransferService: Server created on spark-master:34007
+26/12/08 10:13:27 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/08 10:13:27 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, spark-master, 34007, None)
+26/12/08 10:13:27 INFO BlockManagerMasterEndpoint: Registering block manager spark-master:34007 with 1048.8 MiB RAM, BlockManagerId(driver, spark-master, 34007, None)
+26/12/08 10:13:27 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, spark-master, 34007, None)
+26/12/08 10:13:27 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, spark-master, 34007, None)
+26/12/08 10:13:27 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261208101327-0000/0 on worker-20261208100453-172.20.0.3-45537 (172.20.0.3:45537) with 2 core(s)
+26/12/08 10:13:27 INFO StandaloneSchedulerBackend: Granted executor ID app-20261208101327-0000/0 on hostPort 172.20.0.3:45537 with 2 core(s), 2.0 GiB RAM
+26/12/08 10:13:27 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261208101327-0000/0 is now RUNNING
+26/12/08 10:13:27 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0

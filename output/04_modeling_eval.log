@@ -1,0 +1,76 @@
+26/12/08 10:16:31 INFO SparkContext: Running Spark version 3.5.4
+26/12/08 10:16:31 INFO SparkContext: OS info Linux, 6.18.33.2-microsoft-standard-WSL2, amd64
+26/12/08 10:16:31 INFO SparkContext: Java version 17.0.13
+26/12/08 10:16:31 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/08 10:16:31 INFO ResourceUtils: ==============================================================
+26/12/08 10:16:31 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/08 10:16:31 INFO ResourceUtils: ==============================================================
+26/12/08 10:16:31 INFO SparkContext: Submitted application: 04_modeling_eval
+26/12/08 10:16:31 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/08 10:16:31 INFO ResourceProfile: Limiting resource is cpu
+26/12/08 10:16:31 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/08 10:16:31 INFO SecurityManager: Changing view acls to: spark
+26/12/08 10:16:31 INFO SecurityManager: Changing modify acls to: spark
+26/12/08 10:16:31 INFO SecurityManager: Changing view acls groups to: 
+26/12/08 10:16:31 INFO SecurityManager: Changing modify acls groups to: 
+26/12/08 10:16:31 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/12/08 10:16:31 INFO Utils: Successfully started service 'sparkDriver' on port 39625.
+26/12/08 10:16:31 INFO SparkEnv: Registering MapOutputTracker
+26/12/08 10:16:31 INFO SparkEnv: Registering BlockManagerMaster
+26/12/08 10:16:31 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/08 10:16:31 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/08 10:16:31 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/08 10:16:31 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-f845191a-2c72-4076-8269-01e9da857e47
+26/12/08 10:16:31 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/12/08 10:16:31 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/08 10:16:32 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/08 10:16:32 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/08 10:16:32 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/08 10:16:32 INFO TransportClientFactory: Successfully created connection to spark-master/172.20.0.2:7077 after 30 ms (0 ms spent in bootstraps)
+26/12/08 10:16:32 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261208101632-0002
+26/12/08 10:16:32 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261208101632-0002/0 on worker-20261208100453-172.20.0.3-45537 (172.20.0.3:45537) with 2 core(s)
+26/12/08 10:16:32 INFO StandaloneSchedulerBackend: Granted executor ID app-20261208101632-0002/0 on hostPort 172.20.0.3:45537 with 2 core(s), 2.0 GiB RAM
+26/12/08 10:16:32 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 37025.
+26/12/08 10:16:32 INFO NettyBlockTransferService: Server created on spark-master:37025
+26/12/08 10:16:32 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/08 10:16:32 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, spark-master, 37025, None)
+26/12/08 10:16:32 INFO BlockManagerMasterEndpoint: Registering block manager spark-master:37025 with 1048.8 MiB RAM, BlockManagerId(driver, spark-master, 37025, None)
+26/12/08 10:16:32 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, spark-master, 37025, None)
+26/12/08 10:16:32 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, spark-master, 37025, None)
+26/12/08 10:16:32 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261208101632-0002/0 is now RUNNING
+26/12/08 10:16:32 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/12/08 10:16:48 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+26/12/08 10:16:52 WARN Instrumentation: [84149bfa] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:16:52 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.blas.JNIBLAS
+26/12/08 10:16:52 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.blas.VectorBLAS
+26/12/08 10:16:52 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.lapack.JNILAPACK
+26/12/08 10:16:54 WARN Instrumentation: [97b2c85e] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:17:00 WARN Instrumentation: [5b0f81a9] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:17:04 WARN Instrumentation: [aa7d949f] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:17:13 WARN Instrumentation: [fdb88b5c] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:17:19 WARN Instrumentation: [fdb88b5c] Cholesky solver failed due to singular covariance matrix. Retrying with Quasi-Newton solver.
+26/12/08 10:17:52 WARN Instrumentation: [80191eb7] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:17:58 WARN Instrumentation: [80191eb7] Cholesky solver failed due to singular covariance matrix. Retrying with Quasi-Newton solver.
+26/12/08 10:18:29 WARN Instrumentation: [3e36d0d2] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:18:35 WARN Instrumentation: [3e36d0d2] Cholesky solver failed due to singular covariance matrix. Retrying with Quasi-Newton solver.
+26/12/08 10:19:07 WARN Instrumentation: [bdb9b126] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:19:16 WARN Instrumentation: [bdb9b126] Cholesky solver failed due to singular covariance matrix. Retrying with Quasi-Newton solver.
+26/12/08 10:19:17 WARN Instrumentation: [42d56c25] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:19:27 WARN Instrumentation: [42d56c25] Cholesky solver failed due to singular covariance matrix. Retrying with Quasi-Newton solver.
+26/12/08 10:19:28 WARN Instrumentation: [90eb0a00] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:19:38 WARN Instrumentation: [90eb0a00] Cholesky solver failed due to singular covariance matrix. Retrying with Quasi-Newton solver.
+26/12/08 10:19:39 WARN Instrumentation: [6e1f284d] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:19:49 WARN Instrumentation: [6e1f284d] Cholesky solver failed due to singular covariance matrix. Retrying with Quasi-Newton solver.
+26/12/08 10:19:51 WARN Instrumentation: [3107b1a7] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:19:55 WARN Instrumentation: [699a3872] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:19:59 WARN Instrumentation: [da8590d7] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:20:02 WARN Instrumentation: [26dbde57] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:20:03 WARN Instrumentation: [675b2d12] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:20:04 WARN Instrumentation: [fa4b5361] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:20:04 WARN Instrumentation: [5b05eecf] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:20:06 WARN Instrumentation: [b6e7a370] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:20:13 WARN Instrumentation: [b6e7a370] Cholesky solver failed due to singular covariance matrix. Retrying with Quasi-Newton solver.
+26/12/08 10:20:46 WARN Instrumentation: [d45c0672] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:20:52 WARN Instrumentation: [d45c0672] Cholesky solver failed due to singular covariance matrix. Retrying with Quasi-Newton solver.
+26/12/08 10:21:23 WARN Instrumentation: [1dee12e5] regParam is zero, which might cause numerical instability and overfitting.
+26/12/08 10:21:30 WARN Instrumentation: [1dee12e5] Cholesky solver failed due to singular covariance matrix. Retrying with Quasi-Newton solver.
